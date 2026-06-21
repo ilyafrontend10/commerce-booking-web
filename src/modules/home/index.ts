@@ -1,1 +1,1 @@
-export { HomeScreen } from "./components/home-screen"
+export { HomeScreen } from "@/modules/home/components/home-screen"

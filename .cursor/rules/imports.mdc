@@ -1,0 +1,30 @@
+---
+description: TypeScript path aliases for imports
+alwaysApply: true
+---
+
+# Path Aliases
+
+Always use aliases instead of relative imports (`../`).
+
+| Alias | Path |
+|-------|------|
+| `@/app/*` | `src/app/*` |
+| `@/modules/*` | `src/modules/*` |
+| `@/shared/*` | `src/shared/*` |
+| `@/components/*` | `src/components/*` |
+| `@/ui/*` | `src/components/ui/*` |
+| `@/lib/*` | `src/lib/*` |
+| `@/hooks/*` | `src/shared/hooks/*` |
+| `@/*` | `src/*` (fallback) |
+
+## Examples
+
+```ts
+import { HomeScreen } from "@/modules/home"
+import { Button } from "@/ui/button"
+import { siteConfig } from "@/shared/config/site"
+import { cn } from "@/lib/utils"
+```
+
+Within a module, import internal files via `@/modules/<name>/...`, not `./`.
