@@ -23,6 +23,7 @@ dist-ssr/
 .DS_Store
 .idea/
 .vscode/
+.cursor/
 *.swp
 *.swo
 .windsurf/
